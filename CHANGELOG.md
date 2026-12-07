@@ -14,6 +14,7 @@ Template for new entries (put them under `[Unreleased]`):
 ## [Unreleased]
 
 ### Docs
+- 2026-12-07, branch `docs/agent-rules`: added the "Read first: MuniLink agent rules" section to `AGENTS.md` and a `CLAUDE.md` pointing to it. No change to the page, scripts, styles or tests.
 - 2026-10-29, branch `docs/agent-handbook`: agent handbook. Rewrote `README.md` (kept the run/validate instructions and the WebGL note); added `AGENTS.md`, `docs/PROJECT_CONTEXT.md`, `docs/ARCHITECTURE.md` and this file. No change to the page, scripts, styles or tests; `npm test` 6 passing.
 
 ## [1.0.0] - 2026-07-19, PR #1 (`23363eb`)
