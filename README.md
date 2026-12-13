@@ -57,3 +57,7 @@ The tests read `index.html`, `styles.css`, `app.js` and the logo files and check
 - [`docs/PROJECT_CONTEXT.md`](docs/PROJECT_CONTEXT.md): purpose, audience, glossary, status, roadmap, limits.
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): file map, page structure, scripts, styles, tests, accessibility.
 - [`CHANGELOG.md`](CHANGELOG.md): history.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Contributions welcome: open an issue or a pull request.
