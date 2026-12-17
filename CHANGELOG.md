@@ -13,6 +13,9 @@ Template for new entries (put them under `[Unreleased]`):
 
 ## [Unreleased]
 
+### Changed
+- 2026-12-18, branch `design/taste-landing` (commit 1 of 2): brought the site files in line with what is live on check.munilink.co.za (Cloudflare Pages project `munilink-check`, landing v2 deployed 31 Oct 2026). `main` was behind production: it still held the July v1 page. Every file was fetched from https://munilink-check.pages.dev and matched byte for byte (26 of 26 files). Files: index.html, checklist.html, privacy.html, styles.css, tokens.css, app.js, form.js, the checklist PDF, fonts, icons, robots.txt, sitemap.xml, site.webmanifest. Note: `test/site.test.mjs` on main was written for the v1 page and fails on the live v2 page; it is left unchanged (changing an existing test needs Slyvester's approval).
+
 ### Docs
 - 2026-12-07, branch `docs/agent-rules`: added the "Read first: MuniLink agent rules" section to `AGENTS.md` and a `CLAUDE.md` pointing to it. No change to the page, scripts, styles or tests.
 - 2026-10-29, branch `docs/agent-handbook`: agent handbook. Rewrote `README.md` (kept the run/validate instructions and the WebGL note); added `AGENTS.md`, `docs/PROJECT_CONTEXT.md`, `docs/ARCHITECTURE.md` and this file. No change to the page, scripts, styles or tests; `npm test` 6 passing.
