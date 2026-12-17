@@ -2,6 +2,8 @@
 
 How the page is put together, as on `main` at `23363eb` (19 Jul 2026) plus this docs pass. Update this file in the same commit as any change to the page structure, scripts, styles, server or tests (see `AGENTS.md`).
 
+> **Branch `design/taste-landing` (Dec 2026):** this branch carries the live landing v2 (index, checklist, privacy, `form.js` FormSubmit intake, checklist PDF, self-hosted fonts, `tokens.css` from the brand kit) plus a Taste Skill 2.6 layout pass on `index.html` and `styles.css`. Sections on the page, in order: opening with the SAMPLE award file (`#top`), AGSA record and three gaps (`#problem`), register drift and free tools (`#drift`), how it works (`#approach`), self-check (`#self-check`), checklist offer (`#checklist`), honest status (`#evidence`), intake (`#intake`). Tests: `test/site.test.mjs` (v1, unchanged; 4 of 6 fail on the v2 page, as on production) and `test/landing-taste.test.mjs` (6, the redesign rules). Design notes: `docs/design/taste-pass-2026-12.md`. The sections below still describe the July v1 page.
+
 ## 1. Shape in one picture
 
 ```
