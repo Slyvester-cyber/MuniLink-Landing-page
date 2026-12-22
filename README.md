@@ -35,7 +35,7 @@ The tests read `index.html`, `styles.css`, `app.js` and the logo files and check
 5. Services (`#services`).
 6. Evidence (`#evidence`): "Evidence, without overclaiming.", with items marked In progress.
 7. Pricing (`#pricing`): says public pricing has not yet been published; scope comes before a number.
-8. Resources and Contact (`#contact`); the contact dialog says the contact channel is almost ready.
+8. Resources and Contact (`#contact`); intake is closed and the dialog gives preparation prompts. Enable booking only after a destination is approved.
 9. Footer with the year.
 
 ## Files
